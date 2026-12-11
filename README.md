@@ -34,6 +34,7 @@ presentation 8.0, descriptions 8.0, design 7.9, checkout 6.0, prices 5.7, trust 
 | `sim/audit-detail.mjs` | Read-only pass over all 12 product pages. |
 | `sim/audit-checkout.mjs` | Adds one item, opens checkout, reads the totals. Submits nothing. |
 | `sim/raw-visits.json` | Raw measurements and page text from the 100 visits. |
+| `sim/verify-published.mjs` | Loads the live GitHub Pages report at 390x844 and 1440x900. Checks cards, tables, the chart, console errors, failed requests and side scroll. |
 
 ## How it was run
 
