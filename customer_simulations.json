@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-11T20:35:15.828Z",
+    "generatedAt": "2026-12-11T20:44:46.596Z",
     "site": "https://bageras-u5vab7.freebuff.site",
     "browserRunAt": "2026-12-11T20:28:16.766Z",
     "method": "Each of the 100 synthetic personas was driven through the real, live site in a headless Chrome browser (Playwright). Pages, products, prices, images and load times were recorded from the rendered DOM. Decisions and scores come from a fixed rule set in sim/score.mjs, not from random numbers.",
